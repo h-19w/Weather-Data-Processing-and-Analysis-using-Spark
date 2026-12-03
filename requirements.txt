@@ -1,0 +1,6 @@
+# Weather data processing and analysis (crawler + PySpark notebook)
+# Python 3.13 and Java 17 are also required (Java is not a pip package).
+
+pyspark>=4.0.0
+matplotlib>=3.8
+ipykernel>=6.29
